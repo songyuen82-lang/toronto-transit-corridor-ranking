@@ -1,0 +1,13 @@
+[
+  {
+    "source_id": "ECWE_IBC_2020",
+    "url": "https://assets.metrolinx.com/image/upload/v1668540646/Images/Metrolinx/2020-02-28_ECWE_IBC.pdf",
+    "file": "evidence/tech_support_v0.4/ecwe_ibc_2020.pdf",
+    "retrieved_utc": "2026-11-22T04:35:22.793828+00:00",
+    "sha256": "e6f673c3e844866dd100d8aa06a1385b5beacaa4aaa618f9b7db74b6b2c5f186",
+    "bytes": 2095714,
+    "original_download_sha256": "96839853aaa2ad33442fce72b91d649f17e1e51ee179d4db7516e1d292322c25",
+    "original_download_bytes": 9845262,
+    "archive_processing": "Team-supplied compressed PDF. All 96 pages and extracted page text were checked against the original archive. Image encoding/quality may differ; original download identity is retained separately."
+  }
+]
