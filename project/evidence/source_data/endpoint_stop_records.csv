@@ -1,0 +1,12 @@
+agency,stop_id,stop_name,stop_lat,stop_lon,original_archive,original_archive_sha256
+TTC,5195,Lake Shore Blvd West at Park Lawn Rd,43.62278,-79.481308,evidence/corridor_batch_v0.5/TTC_official_stops.csv,da371c030f9bae5253c2ffef28f261aa2128235e5c321574db5ed7d6e27f0b02
+GO,UN,Union Station GO,43.645195,-79.3806,evidence/corridor_batch_v0.5/GO_official_stops.csv,e0f5302d6682215c4ffab9fa528735b27154d266310d8da52aa9490fe8b3f957
+TTC,16289,Humber College Station LRT Platform,43.729905,-79.601445,evidence/corridor_batch_v0.5/TTC_official_stops.csv,da371c030f9bae5253c2ffef28f261aa2128235e5c321574db5ed7d6e27f0b02
+UP,PA,UP Express Pearson Airport,43.682683,-79.612968,evidence/corridor_batch_v0.5/UP_official_stops.csv,2e1c8cab0e86d463fbb73b0c616435cef7018d31392b626d8535f65bb416ef72
+TTC,14662,Dundas West Station,43.656862,-79.453415,evidence/corridor_batch_v0.5/TTC_official_stops.csv,da371c030f9bae5253c2ffef28f261aa2128235e5c321574db5ed7d6e27f0b02
+TTC,9126,Don Mills Rd at Eglinton Ave East - Don Valley Station,43.720012,-79.338948,evidence/corridor_batch_v0.5/TTC_official_stops.csv,da371c030f9bae5253c2ffef28f261aa2128235e5c321574db5ed7d6e27f0b02
+TTC,1974,Don Mills Rd at Steeles Ave East,43.81104,-79.360513,evidence/corridor_batch_v0.5/TTC_official_stops.csv,da371c030f9bae5253c2ffef28f261aa2128235e5c321574db5ed7d6e27f0b02
+TTC,14717,Kipling Station,43.637354,-79.535939,evidence/corridor_batch_v0.5/TTC_official_stops.csv,da371c030f9bae5253c2ffef28f261aa2128235e5c321574db5ed7d6e27f0b02
+TTC,3117,Sherway Gardens Rd at Sherway Gate (Mall),43.609729,-79.558438,evidence/corridor_batch_v0.5/TTC_official_stops.csv,da371c030f9bae5253c2ffef28f261aa2128235e5c321574db5ed7d6e27f0b02
+TTC,1318,McCowan Rd at Sheppard Ave East,43.789787,-79.259086,evidence/corridor_batch_v0.5/TTC_official_stops.csv,da371c030f9bae5253c2ffef28f261aa2128235e5c321574db5ed7d6e27f0b02
+GO,UI,Unionville GO,43.851689,-79.314332,evidence/corridor_batch_v0.5/GO_official_stops.csv,e0f5302d6682215c4ffab9fa528735b27154d266310d8da52aa9490fe8b3f957
