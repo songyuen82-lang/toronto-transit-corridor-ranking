@@ -47,7 +47,7 @@ The City has 24 candidate higher-order transit corridors and has to make two dec
 
 Subway was excluded as a policy screen: no credible nine-year delivery plan or depot was established. BRT and LRT were compared on three criteria, each normalized to the best value:
 
-$$\max_{t \in \{\text{BRT},\,\text{LRT}\}} U_t = w_E E_t + w_R R_t + w_T T_t$$
+$$\max_{t \in \lbrace \mathrm{BRT}, \mathrm{LRT} \rbrace} U_t = w_E E_t + w_R R_t + w_T T_t$$
 
 where $E$ is ridership per unit of capital cost, $R$ is relative ridership and $T$ is travel-time savings.
 
